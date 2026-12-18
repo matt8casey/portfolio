@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Matthew Casey — Robotics Engineering</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:#f1f3f0;font:17px/1.55 Arial,Helvetica,sans-serif;color:#202827}a{color:inherit;text-underline-offset:5px}a:hover{color:#234f4b}main,nav,footer,.wrap{width:min(1180px,89%);margin:auto}header{background:linear-gradient(120deg,#e9ece9,#dce2df);overflow:hidden}nav,nav div,.row,footer,.switch{display:flex;align-items:center;justify-content:space-between;gap:28px}nav{height:82px;border-bottom:1px solid #26373530;position:relative;z-index:2}nav a{text-decoration:none;font-size:15px;font-weight:600}.logo{font:bold 27px Arial;letter-spacing:-2px}.logo b{color:#336e66}.btn{display:inline-block;background:#295d58;color:white;border-radius:6px;padding:12px 21px;font-weight:600;text-decoration:none;font-size:16px}.btn:hover{background:#1d4844;color:white}.wrap{display:grid;grid-template-columns:48% 52%;align-items:center;padding:65px 0 55px}.intro{position:relative;z-index:1}.label,small{font:14px/1.5 'Courier New',monospace;letter-spacing:.055em;color:#315f59;text-transform:uppercase;font-weight:bold}h1,h2,h3,p{margin:0}h1{font-size:clamp(72px,8.3vw,116px);letter-spacing:-.078em;line-height:.91;margin:22px 0 26px}p{color:#404e4c;max-width:54ch;margin:14px 0 20px}.intro p{max-width:410px;font-size:19px}.links{display:flex;align-items:center;gap:25px;margin-top:31px;font-weight:600}figure{margin:0;position:relative}.stage{position:relative;aspect-ratio:100/93;overflow:hidden}
+.stage img{display:block;position:absolute;width:124%;left:-32.9%;top:0;mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent 26.5%,#000 35%,#000 98%,transparent),linear-gradient(transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
+.stage img[src="cad-014.png"]{width:132%;left:-12.9%;top:3.8%;mask-image:linear-gradient(to right,transparent 10%,#000 20%,#000 76%,transparent 85%),linear-gradient(transparent,#000 4%,#000 94%,transparent)}
+figcaption{text-align:center;color:#445452;font-size:14px}.switch{width:fit-content;background:#ccd5d2;border-radius:8px;padding:4px;gap:0;margin:0 auto 10px}button{font:600 14px Arial;background:none;color:#394b48;border:none;padding:10px 16px;cursor:pointer;border-radius:5px}button[aria-pressed=true]{background:#f6f8f5;color:#214c47;box-shadow:0 1px 4px #22343118}section{padding:68px 0 12px}h2{font-size:clamp(38px,4vw,56px);letter-spacing:-.06em;line-height:1.1;margin-bottom:32px}article{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;padding:42px 0;border-top:1px solid #c4ccc9}h3{font-size:clamp(28px,3vw,40px);line-height:1.1;letter-spacing:-.05em;margin:12px 0 20px}article a,summary{color:#285c56;font-weight:600;cursor:pointer}.visual{background:#e2e7e4;padding:24px;border-radius:10px;text-align:center}.visual img,svg{width:100%;display:block;mix-blend-mode:multiply}.visual label{font-size:15px;font-weight:600}input{display:block;width:90%;margin:16px auto;accent-color:#295d58}.visual p{margin:0 auto;font-size:14px}.dark{background:#263332;color:#fff}.dark svg{mix-blend-mode:normal}.dark p{color:#dee9e6}summary{padding:6px 0}#experience{padding-bottom:65px}#experience div{border-top:1px solid #c4ccc9;padding-top:28px}#experience p{max-width:75ch}footer{padding:44px 0;border-top:1px solid #b1bcb9;flex-wrap:wrap}footer a{font-weight:bold}footer .links{margin:0}
+@media(max-width:760px){nav{height:68px}nav div{gap:16px}nav a{font-size:14px}.wrap,article{grid-template-columns:1fr;gap:26px}.wrap{padding:44px 0 32px}h1{font-size:clamp(62px,17vw,90px)}.intro p{font-size:17px}.label,small{font-size:13px}section{padding-top:45px}article{padding:32px 0}.visual{padding:15px}footer{gap:16px}.links{font-size:16px;gap:18px}nav div a:nth-child(2){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#demo small{color:#b7d9d2}.jugs,.controls{display:flex;align-items:flex-end;justify-content:center;gap:14%;margin:22px 0}.glass{border:3px solid #b7d9d2;border-top:none;position:relative;border-radius:0 0 13px 13px;overflow:hidden;width:clamp(66px,10vw,100px);margin:0 auto 6px;background:repeating-linear-gradient(0deg,transparent 0 29px,#a4c6be55 29px 30px)}.glass div{position:absolute;bottom:0;width:100%;background:#509d91cc;box-shadow:inset 0 3px #b7e6dc}.a{height:93px}.b{height:153px}.controls{gap:12px;margin-bottom:6px}.controls button{background:#dee9e6;color:#1e302e;min-width:80px}.controls button:disabled{opacity:.48;cursor:default}#next{background:#a4d5c9;color:#193330;width:120px}#demo{min-width:0}#routes p{font-size:16px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #44796f;outline-offset:4px}
+#demo button:focus-visible{outline-color:#b7e6dc}
+.stage img,.visual img{filter:saturate(.62)}
+</style><link rel="preload" as="image" href="cad-014.png"></head>
+<body><header><nav><a class="logo" href="#" aria-label="Matthew Casey home">MC<b>.</b></a><div><a href="#work">Projects</a><a href="#experience">Experience</a><a href="resume.pdf">Resume</a><a href="#contact">Contact</a></div></nav>
+<div class="wrap"><div class="intro"><div class="label">Robotics Engineering · UC Riverside</div><h1>Matthew<br>Casey</h1><p>I design mechanical assemblies and write software that helps robots navigate the world around them.</p><div class="links"><a class="btn" href="#work">View projects</a><a href="resume.pdf">View resume</a></div></div>
+<figure><div class="stage"><img id="cad" src="cad-000.png" alt="Assembled platform with a ramp, deck and perimeter rails"></div><figcaption><div class="switch"><button aria-pressed="true">Assembled</button><button aria-pressed="false">Exploded</button></div><a href="#platform">Accessible playground platform</a> · SOLIDWORKS</figcaption></figure></div></header>
+<main><section id="work"><h2>Selected projects</h2>
+<article><div><small>Robotics / ROS 2 · Python · Gazebo</small><h3>TurtleBot 4 wall following</h3><p>I adapted a wall follower to steer a TurtleBot 4 Lite through a physical course. The robot finished the course on its first attempt after I lined it up at the start.</p><p>To measure clearance at the left edge, I transformed LiDAR points into the robot’s coordinate frame, took the median lateral distance and subtracted 17 cm.</p><details><summary>How the controller steers</summary><p>I set a 15 cm target gap and combined distance error with the wall’s heading. The controller slows for corrections, turns away from obstacles ahead and stops if the scan goes stale.</p></details></div>
+<div class="visual"><svg viewBox="0 0 440 218" role="img" aria-label="Top view of a robot next to a straight wall"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#c9d4d0"/></pattern></defs><rect width="440" height="218" fill="url(#grid)"/><path d="M20 24H420" stroke="#263735" stroke-width="7"/><g id="bot" transform="translate(213 123)"><path d="M0 0L-106 -96H106Z" id="fan" fill="#42897d" opacity=".15"/><circle r="51" fill="#fff" stroke="#263735" stroke-width="3"/><path d="M-19 -48h38M-19 48h38" stroke="#263735" stroke-width="8"/><circle r="16" fill="#306e66"/><path d="M28 -10L42 0L28 10Z" fill="#263735"/><path d="M0 0V-51H82" stroke="#26605a" fill="none" stroke-dasharray="4 3"/><text x="68" y="6" font-size="15">17 cm</text></g><path id="dim" stroke="#235953" stroke-width="2" d="M294 27V72"/><text id="gap" x="304" y="55" fill="#235953" font-weight="bold">15 cm</text></svg>
+<label for="range">Distance from center to wall · <output id="value">32 cm</output></label><input id="range" type="range" min="22" max="45" value="32"><p>Adjust the distance to see the edge clearance.<br>Illustrative geometry, target gap 15 cm.</p></div></article>
+<article id="platform"><div><small>Mechanical design / SOLIDWORKS</small><h3>Accessible playground platform</h3><p>I designed a two-person ride so wheelchair users could board without transferring to a seat. The deck rocks on a horizontal shaft while the pedestal rotates underneath it.</p><p>In the first model, the deck clipped the supports as it rocked. I shortened and chamfered the supports and added a crossmember for the stops. I documented ±3° of rocking and a 45° rotation in CAD.</p><a href="platform.pdf">Read the conceptual design report (PDF)</a></div><div class="visual"><img src="cad-015.png" alt="Exploded side view showing the rails, deck, pivot supports and pedestal"><p>Exploded assembly · CAD concept</p></div></article>
+<article id="jugs"><div><small>Software / C++ · Graph algorithms</small><h3>Dijkstra’s algorithm for two water jugs</h3>
+<p>I modeled the water jug puzzle as a weighted graph. Each node represents the amount of water in both jugs. Filling, emptying or pouring creates an edge, and each operation has a cost.</p>
+<p>I built the graph from the empty jugs, adding each reachable state once. I used a min-priority queue to explore the cheapest route first and saved each predecessor and action so I could reconstruct the solution.</p>
+<p>In this example, one extra move cuts the cost from 15 to 8 by avoiding two expensive fills of jug B.</p><details><summary>See the C++ output</summary><p>For 3 L and 5 L jugs, the goal is exactly 4 L in B with A empty. The six costs cover filling A and B, emptying A and B, then pouring in each direction.</p><pre style="font-size:14px;overflow:auto;background:#e2e7e4;padding:16px"><code>Jug(3, 5, 4, 1, 5, 1, 1, 1, 1)
+
+fill A
+pour A B
+fill A
+pour A B
+empty B
+pour A B
+fill A
+pour A B
+success 8</code></pre></details><details><summary>Compare the two routes</summary><p>Both routes start empty and finish with 4 L in jug B and nothing in A. Filling A costs 1, filling B costs 5, and each pour or empty operation costs 1.</p><div id="routes"></div></details></div>
+<div class="visual dark" id="demo"><small>Interactive example · Target (0, 4)</small>
+<div class="jugs"><div><div class="glass a"><div id="waterA"></div></div>A · 3 L</div><div><div class="glass b"><div id="waterB"></div></div>B · 5 L</div></div>
+<div aria-live="polite"><b id="action"></b><p id="stats"></p></div>
+<div class="controls"><button id="prev">Back</button><button id="next">Next move</button></div>
+</div></article>
+</section>
+<section id="experience"><h2>Experience & education</h2><div><small>Multimatic Special Vehicle Operations · 2023–2024</small><h3>Ford Parts Manager</h3><p>I coordinated parts for Mustang GT3 production and customer race teams. I tracked engineering changes and bill of materials revisions across more than 1,000 part numbers, working with teams in the U.S. and U.K.</p></div><div><small>University of California, Riverside · Expected June 2028</small><h3>B.S. in Robotics Engineering</h3><p>Formula SAE team member and Certified SOLIDWORKS Associate. I earned my A.A. in Computer Science at Citrus College in June 2026.</p></div></section></main>
+<footer id="contact"><a href="mailto:Matt.casey8128@gmail.com">Matt.casey8128@gmail.com</a><div class="links"><a href="https://www.linkedin.com/in/matthewcasey8128">LinkedIn</a><a href="https://github.com/matt8casey">GitHub</a><a href="resume.pdf">Resume</a></div></footer>
+<script>
+const byId=id=>document.getElementById(id), buttons=document.querySelectorAll('.switch button');
+buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));byId('cad').src=i?'cad-014.png':'cad-000.png';byId('cad').alt=i?'Exploded isometric view of the platform':'Assembled platform with a ramp, deck and perimeter rails'});
+const slider=byId('range');
+slider.oninput=()=>{const d=+slider.value,y=27+3*d;byId('bot').setAttribute('transform','translate(213 '+y+')');byId('fan').setAttribute('d','M0 0L-106 '+(-3*d)+'H106Z');byId('value').textContent=d+' cm';byId('gap').textContent=(d-17)+' cm';byId('gap').setAttribute('y',(y-24)/2+5);byId('dim').setAttribute('d','M294 27V'+(y-51))};
+function solve(weighted) {
+  const pending=[{a:0,b:0,cost:0,path:[{a:0,b:0,cost:0,label:'Start empty'}]}],seen=new Set();
+  while(pending.length){
+    pending.sort((x,y)=>weighted?x.cost-y.cost:x.path.length-y.path.length);
+    const {a,b,cost,path}=pending.shift(), key=a+','+b;
+    if(seen.has(key))continue;
+    seen.add(key);
+    if(a===0&&b===4)return path;
+    const ab=Math.min(a,5-b),ba=Math.min(b,3-a);
+    for(const [x,y,price,label] of [[3,b,1,'Fill A'],[a,5,5,'Fill B'],[0,b,1,'Empty A'],[a,0,1,'Empty B'],[a-ab,b+ab,1,'Pour A into B'],[a+ba,b-ba,1,'Pour B into A']]){
+      if(!seen.has(x+','+y)){
+        const step={a:x,b:y,cost:cost+price,label};
+        pending.push({...step,path:[...path,step]});
+      }
+    }
+  }
+}
+const cheapest=solve(true),fewest=solve(false);
+let index=0;
+function draw(){
+ const {a,b,cost,label}=cheapest[index];
+ byId('waterA').style.height=a/3*100+'%';
+ byId('waterB').style.height=b/5*100+'%';
+ byId('action').textContent=label+' · ('+a+', '+b+')';
+ byId('stats').textContent='Move '+index+' of '+(cheapest.length-1)+' · Total cost '+cost;
+ byId('prev').disabled=index===0;
+ byId('next').textContent=index===cheapest.length-1?'Restart':'Next move';
+}
+byId('prev').onclick=()=>{index=Math.max(0,index-1);draw()};
+byId('next').onclick=()=>{index=(index+1)%cheapest.length;draw()};
+for(const path of [cheapest,fewest]){
+ const details=document.createElement('p');
+ details.textContent=(path===cheapest?'Lowest cost':'Fewest moves')+' · '+(path.length-1)+' moves · Cost '+path.at(-1).cost+'. '+path.slice(1).map(s=>s.label).join(', ')+'.';
+ byId('routes').append(details);
+}
+draw();
+</script></body></html>
